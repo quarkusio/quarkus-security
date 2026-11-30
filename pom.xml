@@ -15,10 +15,9 @@
     <name>Quarkus Security API</name>
 
     <properties>
-        <cdi-api.version>4.0.1</cdi-api.version>
+        <cdi-api.version>5.0.0</cdi-api.version>
         <jboss-logging.version>3.6.3.Final</jboss-logging.version>
-        <mutiny.version>3.1.0</mutiny.version>
-
+        <mutiny.version>3.3.1</mutiny.version>
         <!-- maven-release-plugin -->
         <releaseProfiles>release</releaseProfiles>
         <signTag>false</signTag><!-- we don't sign tags as we don't want GPG secrets available in repository -->
